@@ -194,7 +194,7 @@ h1 {
 }
 
 
-.referencia-card {
+a.referencia-card {
 
     display: flex;
 
@@ -210,11 +210,35 @@ h1 {
 
     border-radius: 10px;
 
+    color: #771719;
+
+    font-family: Georgia, serif;
+
+    font-size: 0.82rem;
+
     text-decoration: none;
 
     box-shadow: 0 2px 6px rgba(90, 50, 30, 0.08);
 
     transition: 0.3s ease;
+}
+
+
+a.referencia-card:link,
+a.referencia-card:visited,
+a.referencia-card:active {
+
+    color: #771719;
+
+    text-decoration: none;
+}
+
+
+a.referencia-card:hover {
+
+    color: #791b1b;
+
+    text-decoration: none;
 }
 
 
