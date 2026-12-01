@@ -87,10 +87,10 @@ nav a{
 }
 
 .card{ 
-    background:#fffaf2; 
+    background:#fff4e3; 
     padding:20px; 
     border-radius:25px; 
-    box-shadow:0 5px 15px rgba(122, 0, 0, 0.08);
+    box-shadow:0 5px 15px rgba(110, 8, 8, 0.08);
     
     transition:0.3s;
 }

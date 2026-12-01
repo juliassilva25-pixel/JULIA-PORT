@@ -152,6 +152,104 @@ h1 {
     margin-bottom: 25px;
 }
 
+/* =========================
+   REFERÊNCIAS
+   ========================= */
+
+.referencias {
+
+    margin-top: 10px;
+
+    margin-bottom: 22px;
+}
+
+
+.referencias-titulo {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 1.35rem;
+
+    font-style: italic;
+
+    font-weight: 600;
+
+    color: #9b5b4c;
+
+    letter-spacing: 0.5px;
+
+    margin-bottom: 12px;
+}
+
+
+.referencias-cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 10px;
+
+    max-width: 510px;
+}
+
+
+.referencia-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 8px 10px;
+
+    background: #f4e6d0;
+
+    border: 1px solid #e2cdb0;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    box-shadow: 0 2px 6px rgba(90, 50, 30, 0.08);
+
+    transition: 0.3s ease;
+}
+
+
+.referencia-card:hover {
+
+    transform: translateY(-3px);
+
+    border-color: #b67b6b;
+
+    box-shadow: 0 6px 14px rgba(90, 50, 30, 0.15);
+}
+
+
+.referencia-icone {
+
+    color: #8a2929;
+
+    font-size: 0.8rem;
+
+    flex-shrink: 0;
+}
+
+
+.referencia-nome {
+
+    font-family: Georgia, serif;
+
+    font-size: 0.82rem;
+
+    color: #771719;
+
+    line-height: 1.2;
+}
+
+
 .mensagem-final {
 
     margin-top: auto;
@@ -370,6 +468,11 @@ h1 {
     .cards {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    .referencias-cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        max-width: 100%;
+    }
 }
 
 @media (max-width: 650px) {
@@ -413,6 +516,10 @@ h1 {
     .card img {
         width: 100%;
         height: auto;
+    }
+
+    .referencias-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
